@@ -9,4 +9,5 @@
 | Lim Jun Rui   | **Fullstack Engineer** |
 | Elton Ong     | **UI/UX Designer**     |
 | Zames Li      | **Fullstack Engineer** |
+| How Shun Han  | **Fullstack Engineer** |
 
