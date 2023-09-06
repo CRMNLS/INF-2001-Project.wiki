@@ -51,9 +51,11 @@ There should be at least 3 unique pages:
 When will staff be assigned jobs? (1 week prior, 1 month prior, etc)
 
 ### Staff
+1. What is the working hours for the staff ?
+1. Leave policy - system can keep track of valid availability
+1. Company demographic (age, number of captains, number of ship crew etc.)
 1. When will the cut off period be for staff to add and edit their availability? (1 day prior to job allocation or 1 week prior to job allocation, etc)
 2. Can staff indicate their preference for upcoming weeks?
 3. Can staff ignore the warnings and proceed with the rejection?
-4. When is the deadline for staff to reject jobs assigned to them?
-5. How early can staff reject the job assigned to them?
+4. How early/late can staff reject the job assigned to them?
 
