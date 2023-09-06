@@ -4,10 +4,16 @@ Inferences:
 There should be at least 4 pages:
 
 Manager 2 pages:
+
 Landing page to view staff workload
+
 Job allocation page to allocate jobs to staff
+
+
 Staff 2 pages:
+
 Landing page to view weekly job assignments
+
 Page to indicate preference and edit their availability
 
 
