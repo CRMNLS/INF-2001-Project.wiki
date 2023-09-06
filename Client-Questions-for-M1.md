@@ -1,7 +1,9 @@
 # Questions to ask client for M1 based on project description
 
 Inferences:
-There should be at least 4 pages:
+There should be at least 5 pages:
+Everyone: 
+Landing page
 
 Manager 2 pages:
 
